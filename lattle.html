@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LATTLE | EMIGAMES</title>
+    <link rel="stylesheet" href="lattle.css">
+    <script src="lattle-answers.js" defer></script>
+    <script src="lattle.js" defer></script>
+</head>
+
+<body>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <header class="top-bar">
+        <a href="index.html" class="back-link">← Back</a>
+
+        <div class="game-title">
+            <span class="title-square"></span>
+            <span>LATTLE</span>
+            <span id="puzzle-number">#001</span>
+        </div>
+
+        <button class="help-link" id="help-button">
+            How to play
+        </button>
+    </header>
+
+    <main>
+        <section class="game-container">
+
+            <div class="game-heading">
+                <h1>LATTLE</h1>
+                <p>Find today's mystery word!</p>
+            </div>
+
+            <div id="board" class="board"></div>
+
+            <p id="word-length" class="word-length">
+                Today's word has 5 letters. You get 6 tries.
+            </p>
+
+            <p id="message" class="message" aria-live="polite">
+                Good luck!
+            </p>
+
+            <div id="keyboard" class="keyboard"></div>
+
+           <div class="game-footer">
+    <p>A new word every day at midnight Eastern.</p>
+    <p>Come back tomorrow for another challenge!</p>
+
+    <button class="play-button unlimited-button" id="unlimited-button">
+    Play Unlimited LATTLE
+</button>
+
+<button class="play-button unlimited-button hidden" id="daily-button">
+    Back to Daily LATTLE
+</button>
+</div>
+
+        </section>
+    </main>
+
+    <!-- WIN CELEBRATION -->
+    <div id="result-modal" class="modal hidden">
+        <div class="modal-content celebration-content">
+
+            <div class="celebration-icon">🎉</div>
+
+            <h2>Congrats!</h2>
+
+            <p class="result-word">
+                The word was
+                <strong id="result-answer">WORD</strong>
+            </p>
+
+            <p class="come-back">
+                Come back tomorrow!
+            </p>
+
+            <div class="countdown-container">
+                <p>Next LATTLE in</p>
+                <div id="countdown">00:00:00</div>
+                <small>Clock resets at midnight Eastern</small>
+            </div>
+
+            <button class="play-button unlimited-button" id="result-unlimited-button">
+    Play Unlimited LATTLE
+</button>
+
+<button class="play-button" id="close-result">Continue</button>
+            
+
+        </div>
+    </div>
+
+    <!-- HOW TO PLAY -->
+    <div id="help-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-button" id="close-help">×</button>
+
+            <h2>How to play LATTLE</h2>
+
+            <p class="instructions">
+                Guess the secret five-letter word in six tries.
+                Each guess must be a real five-letter word.
+            </p>
+
+            <div class="example">
+                <div class="example-tiles">
+                    <span class="correct">C</span>
+                    <span>R</span>
+                    <span>A</span>
+                    <span>N</span>
+                    <span>E</span>
+                </div>
+                <p>Green: The letter is in the word and in the right spot.</p>
+            </div>
+
+            <div class="example">
+                <div class="example-tiles">
+                    <span>P</span>
+                    <span class="present">I</span>
+                    <span>L</span>
+                    <span>O</span>
+                    <span>T</span>
+                </div>
+                <p>Yellow: The letter is in the word but in the wrong spot.</p>
+            </div>
+
+            <div class="example">
+                <div class="example-tiles">
+                    <span>V</span>
+                    <span>A</span>
+                    <span>G</span>
+                    <span>U</span>
+                    <span>E</span>
+                </div>
+                <p>Gray: The letter isn't in the word.</p>
+            </div>
+
+            <p class="instructions">
+                A new word arrives every day at midnight Eastern Time!
+            </p>
+
+            <button class="play-button" id="play-button">
+                Let's play!
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        Made with care by <strong>EMIGAMES</strong>
+    </footer>
+
+</body>
+</html>

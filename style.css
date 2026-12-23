@@ -1,0 +1,340 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: #fff8e9;
+    color: #713d25;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 55px 24px 45px;
+    background:
+        radial-gradient(ellipse at 15% 0%, #ffe5a6 0%, transparent 35%),
+        radial-gradient(ellipse at 90% 10%, #ffe8b0 0%, transparent 32%),
+        #fff5e4;
+    border-bottom: 5px solid #ffe2ad;
+}
+
+.hero-content {
+    width: min(1050px, 100%);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.mascot {
+    display: block;
+    width: 270px;
+    max-width: 38%;
+    height: auto;
+    object-fit: contain;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: center;
+}
+
+.logo {
+    font-size: clamp(48px, 8vw, 88px);
+    font-weight: 1000;
+    letter-spacing: -5px;
+    line-height: 1.05;
+    color: #f47b24;
+    text-shadow: 0 4px 0 #ffd7a2;
+}
+
+.logo span {
+    color: #ffc83f;
+}
+
+.tagline {
+    display: inline-block;
+    margin: 15px 0 20px;
+    padding: 10px 35px;
+    background: linear-gradient(#ffdc60, #ffb92f);
+    border: 3px solid #ff9e2d;
+    border-radius: 40px;
+    box-shadow: 0 5px 0 #e88a26;
+    color: #783b1d;
+    font-size: 23px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+
+.welcome {
+    font-size: 25px;
+    font-weight: 900;
+    margin-top: 5px;
+}
+
+.intro {
+    max-width: 550px;
+    margin: 5px auto 0;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* GAMES */
+
+.games-section {
+    width: min(850px, 92%);
+    margin: 30px auto 45px;
+    text-align: center;
+}
+
+.section-heading {
+    display: inline-block;
+    padding: 7px 35px;
+    border-radius: 35px;
+    background: linear-gradient(#ffe6ad, #ffd18a);
+    box-shadow: 0 5px 0 #f0b969;
+    color: #783b1d;
+    font-size: 35px;
+    font-weight: 1000;
+}
+
+.section-description {
+    margin: 17px 0 22px;
+    font-size: 21px;
+    color: #925b3d;
+}
+
+/* GAME BUTTONS */
+
+.game-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 115px;
+    padding: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.18);
+    border-radius: 42px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.25);
+    transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.game-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        165deg,
+        rgba(255,255,255,0.18) 0%,
+        rgba(255,255,255,0.04) 48%,
+        rgba(0,0,0,0.12) 49%,
+        transparent 100%
+    );
+    pointer-events: none;
+}
+
+.game-card h3,
+.game-card p {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+}
+
+.game-card h3 {
+    font-size: 34px;
+    font-weight: 1000;
+    margin-bottom: 2px;
+}
+
+.game-card p {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.08);
+}
+
+.game-card:active {
+    transform: translateY(4px);
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* GAME COLORS */
+
+.lattle {
+    background: linear-gradient(110deg, #54c923, #08732d);
+}
+
+.rare-cookie {
+    background: linear-gradient(110deg, #2697ff, #1239b8);
+}
+
+.chess {
+    background: linear-gradient(110deg, #ff3030, #3821a5);
+}
+
+.volblast {
+    background: linear-gradient(110deg, #315d9b, #102754);
+}
+
+.mountain {
+    background: linear-gradient(110deg, #53c92d, #08713a);
+}
+
+/* ACCOUNT */
+
+.account-section {
+    width: min(910px, 92%);
+    margin: 50px auto 35px;
+    padding: 30px 20px;
+    text-align: center;
+    background: #fffdfa;
+    border: 2px solid #ffdfb0;
+    border-radius: 28px;
+    box-shadow: 0 7px 0 rgba(211, 145, 75, 0.12);
+}
+
+.account-section h2 {
+    font-size: 35px;
+    font-weight: 1000;
+    margin-bottom: 8px;
+}
+
+.account-section p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.account-section button {
+    padding: 12px 45px;
+    border: 3px solid #e65e16;
+    border-radius: 35px;
+    background: linear-gradient(#ffad36, #ff7925);
+    color: white;
+    font-size: 21px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #d95417;
+}
+
+.account-section button:hover {
+    filter: brightness(1.07);
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px 15px 35px;
+    color: #925b3d;
+    font-size: 16px;
+}
+
+footer span {
+    width: min(18%, 180px);
+    height: 3px;
+    background: #e8bb83;
+    border-radius: 5px;
+}
+
+/* ANIMATION */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .hero {
+        padding: 35px 18px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .mascot {
+        width: 210px;
+        max-width: 75%;
+    }
+
+    .logo {
+        font-size: clamp(48px, 13vw, 70px);
+        letter-spacing: -3px;
+    }
+
+    .tagline {
+        font-size: 18px;
+    }
+
+    .welcome {
+        font-size: 22px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
+
+    .section-description {
+        font-size: 17px;
+    }
+
+    .game-card {
+        min-height: 100px;
+        border-radius: 30px;
+    }
+
+    .game-card h3 {
+        font-size: 27px;
+    }
+
+    .game-card p {
+        font-size: 14px;
+    }
+
+    .account-section h2 {
+        font-size: 29px;
+    }
+
+    .account-section p {
+        font-size: 17px;
+    }
+}
